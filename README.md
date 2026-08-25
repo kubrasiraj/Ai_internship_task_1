@@ -1,96 +1,144 @@
-# 🤖 Rule-Based AI Chatbot
+# Rule-Based AI Chatbot
 
 A simple rule-based AI chatbot built with Python as part of my Artificial Intelligence internship.
 
-This project focuses on understanding basic AI concepts such as **control flow, if-else conditions, decision-making, and continuous user interaction**.
+The chatbot is called **NOVA** and uses predefined responses stored in a Python dictionary. It takes user input, normalizes it, checks the input against the available responses, and returns the appropriate reply.
 
-## 📌 About the Project
+## About the Project
 
-This chatbot does not use Machine Learning or Deep Learning.
+This project focuses on the fundamentals of rule-based artificial intelligence, including:
 
-Instead, it follows predefined rules to understand specific user inputs and provide appropriate responses.
+* User input handling
+* Input normalization
+* Dictionary-based response mapping
+* Conditional logic
+* Continuous interaction using a while loop
+* Exit command handling
+* Fallback responses for unknown inputs
 
-For example, if the user says **"hello"**, the chatbot responds with a greeting. If the user says **"bye"**, the chatbot ends the conversation.
+The chatbot does not use Machine Learning or Deep Learning. Its responses are based on predefined rules.
 
-## ✨ Features
+## Features
 
-* 👋 Handles common greetings like `hello`, `hi`, and `hey`
-* 💬 Responds to predefined questions
-* 🤖 Provides basic information about AI, Python, Machine Learning, and FastAPI
-* 🙏 Handles simple messages such as `thanks`
-* 🔄 Runs continuously until the user exits
-* 🚪 Supports `bye`, `exit`, and `quit` commands
-* ❓ Gives a default response for unknown inputs
+* Handles common greetings such as `hello`, `hi`, and `hey`
+* Responds to basic conversational questions
+* Provides basic information about Artificial Intelligence
+* Provides basic information about Python
+* Provides basic information about Machine Learning
+* Provides basic information about FastAPI
+* Handles `thank you` and `thanks`
+* Handles `good morning`, `good afternoon`, and `good evening`
+* Supports `bye`, `exit`, and `quit` commands
+* Provides a fallback response when the input is not recognized
+* Uses `.lower()` and `.strip()` to normalize user input
+* Uses a dictionary and `.get()` for response lookup
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-* 🐍 Python
-* 🔀 If-Else Statements
-* 🔄 While Loop
-* ⌨️ User Input Handling
-* 🧠 Basic Rule-Based AI Logic
+* Python
+* Dictionaries
+* If-Else Logic
+* While Loop
+* User Input Handling
+* String Methods
 
-## ▶️ How to Run
+## How It Works
 
-1. Clone this repository:
-
-```bash
-git clone <your-repository-url>
-```
-
-2. Open the project folder:
-
-```bash
-cd rule-based-chatbot
-```
-
-3. Run the Python file:
-
-```bash
-python chatbot.py
-```
-
-4. Start chatting with the bot 🤖
-
-## 💬 Example
+The chatbot follows a simple flow:
 
 ```text
-Bot: Hello! I am your AI chatbot.
-Bot: Type 'bye' to exit.
-
-You: hello
-Bot: Hello! How can I help you?
-
-
-
-You: what is python
-Bot: Python is a popular programming language used in web development, data science, AI, and automation.
-
-You: bye
-Bot: Goodbye! Have a nice day.
+User Input
+    ↓
+Convert input to lowercase
+    ↓
+Remove extra spaces
+    ↓
+Check for exit command
+    ↓
+Search input in NOVA's response dictionary
+    ↓
+Return matching response
+    ↓
+If no match is found, return fallback response
+    ↓
+Continue conversation
 ```
 
-## 📚 What I Learned
+## Example Conversation
 
-While building this project, I practiced:
+```text
+=====================WELCOME TO MY RULE BASED AI CHATBOT==================
 
-* Writing conditions using `if`, `elif`, and `else`
+NOVA: Hello! I am NOVA, your AI chatbot.
+NOVA: You can ask me basic questions.
+NOVA: Type 'bye', 'exit', or 'quit' to end the conversation.
+
+You: hello
+NOVA: Hello! How can I help you?
+
+You: what is artificial intelligence
+NOVA: Artificial Intelligence is the ability of machines to perform tasks that normally require human intelligence.
+
+
+You: bye
+NOVA: Goodbye! Have a great day!
+```
+
+## How to Run
+
+Make sure Python is installed on your system.
+
+Run the chatbot using:
+
+```bash
+python chatbot_basic.py
+```
+
+Then enter your questions in the terminal.
+
+To end the conversation, type:
+
+```text
+bye
+```
+
+or
+
+```text
+exit
+```
+
+or
+
+```text
+quit
+```
+
+## Project Structure
+
+```text
+Ai_internship_task_1/
+│
+├── chatbot_basic.py
+└── README.md
+```
+
+## What I Learned
+
+Through this project, I practiced:
+
+* Building a simple rule-based chatbot
+* Working with Python dictionaries
+* Handling and normalizing user input
 * Using loops for continuous interaction
-* Taking and processing user input
-* Building simple decision-making logic
-* Understanding the basic idea behind rule-based systems
+* Using conditional logic for decision making
+* Handling unknown inputs with a fallback response
+* Organizing predefined chatbot responses
 
-## 🚀 Future Improvements
 
-Some improvements I may add later:
 
-* Add more questions and responses
-* Give the chatbot a simple personality
-* Add a user-friendly interface using Streamlit
-* Improve the way the chatbot handles different inputs
+## Internship Project
 
-## 👩‍💻 Internship Project
+**Project 1: Rule-Based AI Chatbot**
 
-**Project 1 — Rule-Based AI Chatbot**
-
-Built as part of an Artificial Intelligence internship to practice the fundamentals of AI logic and control flow.
+This project was completed as part of an Artificial Intelligence internship to practice basic AI concepts, control flow, and rule-based decision making.
